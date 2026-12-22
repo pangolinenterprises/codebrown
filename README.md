@@ -14,7 +14,7 @@ Run forward with the left stick, WASD or arrows. Five people per venue must each
 
 Cross the yellow bridge to the North Shore, run from home plate to center field, avoid rolling luggage at the airport and dodge sliding pucks on the ice. A hit slows you for 0.85 seconds.
 
-The 80 questions in quiz.js use separate shuffled pools of 40 modern, 24 older and 16 franchise questions. Each 20-checkpoint game targets 10/6/4. Replacements stay in the same category. The browser saves unused cards locally when storage is available. There are no player accounts.
+The 80 questions in quiz.js use separate shuffled pools of 40 medium, 28 hard and 12 boss questions. Each 20-checkpoint game targets 10 medium, 7 hard and 3 boss questions, with the first checkpoint starting at medium difficulty. Replacements stay in the same difficulty pool. The browser saves unused cards locally when storage is available. There are no player accounts.
 
 Unofficial fictional venue layouts. Three.js and Bungee licenses included.
 

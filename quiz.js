@@ -1,12 +1,12 @@
-const questions=[[["Which Steeler was called The Bus?", "Jerome Bettis", "Franco Harris", "James Harrison", "Jack Lambert"],
+const questionPools=[[[ "Which Hall of Fame running back joined Pittsburgh in a 1996 trade from St. Louis?", "Jerome Bettis", "Franco Harris", "James Harrison", "Jack Lambert"],
 ["Which team did the Steelers beat in Super Bowl XLIII?", "Cardinals", "Seahawks", "Rams", "Vikings"],
 ["Who wore 43 with the famous flowing hair?", "Troy Polamalu", "Hines Ward", "Joey Porter", "Rod Woodson"],
 ["Who did the Pens beat in the 2009 Cup Final?", "Detroit", "Nashville", "San Jose", "Chicago"],
-["Who won Super Bowl XL MVP?", "Hines Ward", "Jerome Bettis", "Willie Parker", "Joey Porter"],
+["Which Steelers wide receiver won Super Bowl XL MVP and later became the franchise’s all-time receptions and receiving-yards leader?", "Hines Ward", "Jerome Bettis", "Willie Parker", "Joey Porter"],
 ["Who scored both Pens goals in Game 7 of the 2009 Final?", "Max Talbot", "Sidney Crosby", "Jordan Staal", "Evgeni Malkin"],
 ["Who caught the winning TD in Super Bowl XLIII?", "Santonio Holmes", "Hines Ward", "Heath Miller", "Nate Washington"],
 ["Which Penguin won the 2009 Conn Smythe Trophy?", "Evgeni Malkin", "Sidney Crosby", "Marc-André Fleury", "Sergei Gonchar"],
-["Who won the 2013 NL MVP with the Pirates?", "Andrew McCutchen", "Starling Marte", "Neil Walker", "Pedro Alvarez"],
+["Which Pirates outfielder won the 2013 NL MVP after finishing in the top five in WAR that season?", "Andrew McCutchen", "Starling Marte", "Neil Walker", "Pedro Alvarez"],
 ["Which pitcher heard PNC Park chant his name in the 2013 Wild Card Game?", "Johnny Cueto", "Jake Arrieta", "Gerrit Cole", "Madison Bumgarner"],
 ["Which catcher homered twice in the 2013 Pirates Wild Card win?", "Russell Martin", "Jason Kendall", "Francisco Cervelli", "Ryan Doumit"],
 ["Which club did Pittsburgh beat in the 2013 Wild Card Game?", "Reds", "Cubs", "Cardinals", "Brewers"],
@@ -18,7 +18,7 @@ const questions=[[["Which Steeler was called The Bus?", "Jerome Bettis", "Franco
 ["Which team traded Jerome Bettis to Pittsburgh in 1996?", "Rams", "Bears", "Lions", "Browns"],
 ["Who succeeded Bill Cowher as Steelers head coach?", "Mike Tomlin", "Chuck Noll", "Dick LeBeau", "Bruce Arians"],
 ["Which Steeler returned an interception 100 yards in Super Bowl XLIII?", "James Harrison", "Troy Polamalu", "Ike Taylor", "James Farrior"],
-["Which college did the Steelers draft Big Ben from?", "Miami (Ohio)", "Ohio State", "Miami (Florida)", "Pitt"],
+["Which MAC school produced the quarterback Pittsburgh selected 11th overall in 2004?", "Miami (Ohio)", "Ohio State", "Miami (Florida)", "Pitt"],
 ["Who threw the trick-play TD pass to Hines Ward in Super Bowl XL?", "Antwaan Randle El", "Ben Roethlisberger", "Jerome Bettis", "Charlie Batch"],
 ["Who broke a 75-yard TD run for Pittsburgh in Super Bowl XL?", "Willie Parker", "Jerome Bettis", "Duce Staley", "Verron Haynes"],
 ["Who did the Steelers beat for their fifth Lombardi Trophy?", "Seahawks", "Cardinals", "Rams", "Vikings"],
@@ -38,53 +38,66 @@ const questions=[[["Which Steeler was called The Bus?", "Jerome Bettis", "Franco
 ["Which team did the Pens beat in double OT to reach the 2017 Cup Final?", "Senators", "Capitals", "Lightning", "Rangers"],
 ["Who scored the double-OT goal against Ottawa to send the Pens to the 2017 Final?", "Chris Kunitz", "Sidney Crosby", "Phil Kessel", "Bryan Rust"],
 ["Which team did Crosby beat in a shootout at the 2008 Winter Classic?", "Sabres", "Flyers", "Bruins", "Capitals"]],
-[["Who wore 66 for the Pens?", "Mario Lemieux", "Sidney Crosby", "Evgeni Malkin", "Kris Letang"],
-["Who caught the Immaculate Reception?", "Franco Harris", "Lynn Swann", "John Stallworth", "Jerome Bettis"],
-["Which number did the Pirates retire for Clemente?", "21", "42", "8", "9"],
-["What year did the Pens first win the Cup?", "1991", "1967", "1984", "1996"],
-["Who coached Pittsburgh to four Super Bowl wins in the 1970s seasons?", "Chuck Noll", "Bill Cowher", "Mike Tomlin", "Art Rooney"],
-["Which Pitt star won the 1976 Heisman?", "Tony Dorsett", "Dan Marino", "Larry Fitzgerald", "Mike Ditka"],
-["Which Pirate was nicknamed Pops?", "Willie Stargell", "Roberto Clemente", "Dave Parker", "Ralph Kiner"],
-["Who threw the Immaculate Reception pass?", "Terry Bradshaw", "Joe Gilliam", "Bobby Layne", "Ben Roethlisberger"],
-["Who hit the walk-off homer in Game 7 of the 1960 World Series?", "Bill Mazeroski", "Dick Groat", "Roberto Clemente", "Bill Virdon"],
-["Who lost to the Pirates in both the 1971 and 1979 World Series?", "Orioles", "Yankees", "Red Sox", "Athletics"],
-["Which broadcaster created the Terrible Towel?", "Myron Cope", "Bob Prince", "Mike Lange", "Bill Hillgrove"],
-["Who won the 1979 World Series MVP?", "Willie Stargell", "Dave Parker", "Kent Tekulve", "Bill Madlock"],
-["Which team did Pittsburgh beat for its first Super Bowl win?", "Vikings", "Rams", "Cowboys", "Raiders"],
-["Who coached the Penguins to the 1991 Cup?", "Bob Johnson", "Scotty Bowman", "Dan Bylsma", "Mike Sullivan"],
-["Who was the 1971 World Series MVP?", "Roberto Clemente", "Willie Stargell", "Dock Ellis", "Steve Blass"],
-["Which club did Pittsburgh sweep in the 1992 Stanley Cup Final?", "Chicago", "Minnesota", "Calgary", "Vancouver"],
-["Which team faced the Steelers in the Immaculate Reception game?", "Raiders", "Dolphins", "Jets", "Browns"],
-["On which island was Roberto Clemente born in?", "Puerto Rico", "Dominican Republic", "Venezuela", "Cuba"],
-["Which club beat the Pirates in the 1992 NLCS on Sid Bream’s slide?", "Braves", "Reds", "Phillies", "Dodgers"],
-["Which song became the 1979 Pirates’ anthem?", "We Are Family", "Celebration", "Stayin’ Alive", "September"],
-["Which Steelers defensive tackle was called Mean Joe?", "Joe Greene", "Joe Gilliam", "Joe Walton", "Joe Gordon"],
-["Which nickname belonged to the Steelers’ 1970s defense?", "Steel Curtain", "Purple People Eaters", "Doomsday", "Orange Crush"],
+[["Which Penguins icon wore 66 throughout his Hall of Fame playing career?", "Mario Lemieux", "Sidney Crosby", "Evgeni Malkin", "Kris Letang"],
+["Which 1972 rookie from Penn State made the catch known as the Immaculate Reception?", "Franco Harris", "Lynn Swann", "John Stallworth", "Jerome Bettis"],
+["Which uniform number did the Pirates retire for Hall of Famer Roberto Clemente?", "21", "42", "8", "9"],
+["In which year did Pittsburgh win its first Stanley Cup?", "1991", "1967", "1984", "1996"],
+["Which coach led Pittsburgh to Super Bowl wins after the 1974, 1975, 1978 and 1979 seasons?", "Chuck Noll", "Bill Cowher", "Mike Tomlin", "Art Rooney"],
+["Which Pitt running back won the 1976 Heisman Trophy?", "Tony Dorsett", "Dan Marino", "Larry Fitzgerald", "Mike Ditka"],
+["Which Hall of Fame Pirates slugger was nicknamed Pops?", "Willie Stargell", "Roberto Clemente", "Dave Parker", "Ralph Kiner"],
+["Who threw the pass that Franco Harris caught for the Immaculate Reception?", "Terry Bradshaw", "Joe Gilliam", "Bobby Layne", "Ben Roethlisberger"],
+["Who hit the walk-off home run in Game 7 of the 1960 World Series?", "Bill Mazeroski", "Dick Groat", "Roberto Clemente", "Bill Virdon"],
+["Which team did the Pirates face in both the 1971 and 1979 World Series?", "Orioles", "Yankees", "Red Sox", "Athletics"],
+["Which Pittsburgh broadcaster created the Terrible Towel?", "Myron Cope", "Bob Prince", "Mike Lange", "Bill Hillgrove"],
+["Who was the 1979 World Series MVP for Pittsburgh?", "Willie Stargell", "Dave Parker", "Kent Tekulve", "Bill Madlock"],
+["Which team did Pittsburgh beat for its first Super Bowl victory?", "Vikings", "Rams", "Cowboys", "Raiders"],
+["Who coached the Penguins to their first Cup in 1991?", "Bob Johnson", "Scotty Bowman", "Dan Bylsma", "Mike Sullivan"],
+["Who was named MVP of the 1971 World Series for Pittsburgh?", "Roberto Clemente", "Willie Stargell", "Dock Ellis", "Steve Blass"],
+["Which team did Pittsburgh sweep in the 1992 Stanley Cup Final?", "Chicago", "Minnesota", "Calgary", "Vancouver"],
+["Which team faced the Steelers in the 1972 divisional playoff featuring the Immaculate Reception?", "Raiders", "Dolphins", "Jets", "Browns"],
+["On which Caribbean island was Roberto Clemente born?", "Puerto Rico", "Dominican Republic", "Venezuela", "Cuba"],
+["Which team’s Sid Bream scored on a 1992 NLCS slide to beat the Pirates?", "Braves", "Reds", "Phillies", "Dodgers"],
+["Which song became an anthem for the 1979 Pirates?", "We Are Family", "Celebration", "Stayin’ Alive", "September"],
+["Which Steelers defensive tackle was nicknamed Mean Joe?", "Joe Greene", "Joe Gilliam", "Joe Walton", "Joe Gordon"],
+["What nickname belonged to Pittsburgh’s dominant 1970s defense?", "Steel Curtain", "Purple People Eaters", "Doomsday", "Orange Crush"],
 ["Which team did Mario Lemieux score five goals in five different ways against in 1988?", "Devils", "Flyers", "Rangers", "Islanders"],
-["Who wore 68 alongside Mario Lemieux in the early ’90s?", "Jaromír Jágr", "Ron Francis", "Kevin Stevens", "Paul Coffey"]],
+["Who wore 68 alongside Mario Lemieux in the early 1990s Penguins?", "Jaromír Jágr", "Ron Francis", "Kevin Stevens", "Paul Coffey"]],
 [["Which river runs past PNC Park?", "Allegheny", "Ohio", "Monongahela", "Delaware"],
 ["What was Acrisure Stadium originally called?", "Heinz Field", "Forbes Field", "Three Rivers Stadium", "PNC Field"],
 ["What’s the Pirates’ feathered mascot?", "Pirate Parrot", "Iceburgh", "Steely McBeam", "Bucco Owl"],
 ["Which side of a Steelers helmet has the logo?", "Right", "Left", "Both", "Neither"],
-["Who has a bridge named after him near PNC Park?", "Roberto Clemente", "Willie Stargell", "Honus Wagner", "Babe Ruth"],
-["Which former stadium housed both Steelers and Pirates?", "Three Rivers Stadium", "Civic Arena", "PNC Park", "Heinz Field"],
-["What’s the Penguins’ mascot called?", "Iceburgh", "Steely", "Slapshot", "Skates"],
-["Which park preceded Three Rivers for the Pirates?", "Forbes Field", "Exposition Park", "PNC Park", "Shibe Park"],
-["What’s the Pens’ home arena called?", "PPG Paints Arena", "PNC Park", "Heinz Field", "The Garden"],
-["Which team joined the Steelers to form the 1943 Steagles?", "Philadelphia Eagles", "Chicago Cardinals", "Cleveland Rams", "Detroit Lions"],
-["What was the original name of Pittsburgh’s NFL team?", "Pirates", "Ironmen", "Panthers", "Maulers"],
-["What was the Civic Arena’s icy nickname?", "The Igloo", "The Freezer", "The Icebox", "The Pond"],
-["Which neighborhood was home to Forbes Field?", "Oakland", "North Shore", "South Side", "Lawrenceville"],
-["The Roberto Clemente Bridge is also known as which bridge?", "Sixth Street", "Seventh Street", "Ninth Street", "Smithfield Street"],
-["What’s the name of the Steelers’ hard-hat mascot?", "Steely McBeam", "Iron Mike", "Steel City Sam", "Blitzburgh Bob"],
-["Which college hosts the Steelers’ traditional Latrobe training camp?", "Saint Vincent", "Duquesne", "Robert Morris", "Pitt"]]]
+["Which Pipers star won MVP of the inaugural 1967–68 ABA season and led Pittsburgh to the title?", "Connie Hawkins", "Charlie Williams", "Art Heyman", "Doug Moe"],
+["Which Pittsburgh Pipers star had previously played for the Harlem Globetrotters before becoming the franchise face?", "Connie Hawkins", "Wilt Chamberlain", "Mel Daniels", "Roger Brown"],
+["Which team did the Pittsburgh Pipers defeat to win the first ABA championship?", "New Orleans Buccaneers", "Indiana Pacers", "Kentucky Colonels", "Denver Rockets"],
+["Which 1974 Steelers signing went undrafted, became a Hall of Fame safety, and spent his entire career in Pittsburgh?", "Donnie Shell", "Mike Wagner", "Carnell Lake", "Dermontti Dawson"],
+["Which Steelers Hall of Fame center was selected in the fifth round of Pittsburgh’s famous 1974 draft?", "Mike Webster", "Marv Kellum", "Jim Clack", "Ray Mansfield"],
+["Which Penguins executive built the 1991 Stanley Cup champion roster as general manager?", "Craig Patrick", "Bob Johnson", "Ed Johnston", "Scotty Bowman"],
+["Which goaltender started for Pittsburgh when the Penguins won the 1991 and 1992 Stanley Cups?", "Tom Barrasso", "Frank Pietrangelo", "Ken Wregget", "Marc-André Fleury"],
+["Which Pirates pitcher was named MVP of the 1971 National League Championship Series?", "Roberto Clemente", "Steve Blass", "Dock Ellis", "Nelson Briles"],
+["Who hit the Pirates’ only home run in the decisive Game 7 of the 1979 World Series?", "Willie Stargell", "Dave Parker", "Bill Madlock", "Richie Hebner"],
+["Which former Pirates outfielder, known as The Cobra, was NL MVP runner-up to teammate Willie Stargell in 1979?", "Dave Parker", "Al Oliver", "Bill Robinson", "Bobby Bonds"],
+["Which Penguin scored the overtime goal in Game 7 of the 1992 Patrick Division semifinal against Washington?", "Jaromír Jágr", "Mario Lemieux", "Ron Francis", "Kevin Stevens"],
+["Which Pittsburgh team, renamed from the Pipers, moved to Minnesota for the 1968–69 ABA season?", "Pipers", "Condors", "Spirit", "Ironmen"]]]
+
+const easyModern=[0,4,8,20]
+const questions=[
+  [...questionPools[0].filter((_,i)=>!easyModern.includes(i)), ...questionPools[2].slice(0,4)],
+  [...questionPools[1], ...easyModern.map(i=>questionPools[0][i])],
+  questionPools[2].slice(4)
+]
 // Shuffled bags are persisted by question number so a restart does not reset the rotation.
 const key='threeRivers.cards.v3'
 let bags=[[],[],[]],order=[],recent=[[],[],[]]
 try{let saved=JSON.parse(localStorage.getItem(key))
 if(saved?.length===3&&saved.every((a,k)=>Array.isArray(a)&&a.every(i=>questions[k][i])))bags=saved}catch{}
+let difficultyDeck=[]
 function plan(l){
-order=shuffle(l%2?[0,0,1,1,2]:[0,0,0,1,2])
+if(l===0||!difficultyDeck.length){
+  difficultyDeck=shuffle([0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,2,2,2])
+  let medium=difficultyDeck.indexOf(0)
+  ;[difficultyDeck[0],difficultyDeck[medium]]=[difficultyDeck[medium],difficultyDeck[0]]
+}
+order=difficultyDeck.slice(l*5,l*5+5)
 }
 function draw(){
 let k=order[count],pool=questions[k]
