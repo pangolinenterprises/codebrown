@@ -79,14 +79,96 @@ const questionPools=[[[ "Which Hall of Fame running back joined Pittsburgh in a 
 ["Which Penguin scored the overtime goal in Game 7 of the 1992 Patrick Division semifinal against Washington?", "Jaromír Jágr", "Mario Lemieux", "Ron Francis", "Kevin Stevens"],
 ["Which Pittsburgh team, renamed from the Pipers, moved to Minnesota for the 1968–69 ABA season?", "Pipers", "Condors", "Spirit", "Ironmen"]]]
 
-const easyModern=[0,4,8,20]
 const questions=[
-  [...questionPools[0].filter((_,i)=>!easyModern.includes(i)), ...questionPools[2].slice(0,4)],
-  [...questionPools[1], ...easyModern.map(i=>questionPools[0][i])],
-  questionPools[2].slice(4)
+[
+["Which Steeler returned an INT 100 yards in Super Bowl XLIII?", "James Harrison", "Troy Polamalu", "Ike Taylor", "Deshea Townsend"],
+["Who scored the 2017 OT goal sending Pittsburgh to the Cup Final?", "Chris Kunitz", "Sidney Crosby", "Justin Schultz", "Phil Kessel"],
+["Which Pirate homered against Johnny Cueto in the 2013 Wild Card?", "Russell Martin", "Marlon Byrd", "Pedro Alvarez", "Neil Walker"],
+["Which Pitt RB rushed for 2,019 yards in 2014?", "James Conner", "LeSean McCoy", "Tony Dorsett", "Chris Blewitt"],
+["Which actor grew up in Robinson Township and is a Pittsburgh fan?", "Michael Keaton", "Tom Cruise", "Mark Cuban", "John Krasinski"],
+["Who caught the deflected Immaculate Reception pass?", "Franco Harris", "Lynn Swann", "John Stallworth", "Terry Bradshaw"],
+["Who scored 50 goals in 39 games for Pittsburgh in 1995–96?", "Mario Lemieux", "Jaromír Jágr", "Kevin Stevens", "Rick Tocchet"],
+["Who hit the 1960 World Series walk-off homer?", "Bill Mazeroski", "Roberto Clemente", "Dick Groat", "Bob Clemente"],
+["Which Pitt WR won the 2003 Biletnikoff Award?", "Larry Fitzgerald", "Antonio Bryant", "Jon Baldwin", "Larry Csonka"],
+["What stadium did Steelers and Pirates share before Acrisure?", "Three Rivers", "Forbes Field", "Civic Arena", "Point Stadium"],
+["Who won Super Bowl XL MVP for Pittsburgh?", "Hines Ward", "Antwaan Randle El", "Ben Roethlisberger", "Jerome Bettis"],
+["Who coached Pittsburgh to Cups in 2016 and 2017?", "Mike Sullivan", "Dan Bylsma", "Michel Therrien", "Ed Johnston"],
+["Which Pirate won 2013 NL MVP?", "Andrew McCutchen", "Pedro Alvarez", "Starling Marte", "Neil Walker"],
+["Which rival did Pitt upset 13–9 in the 2007 Backyard Brawl?", "West Virginia", "Penn State", "Notre Dame", "Miami"],
+["Which Western Pennsylvania native won four Super Bowls with San Francisco?", "Joe Montana", "Dan Marino", "Jim Kelly", "Mike Ditka"],
+["What nickname was given to Pittsburgh’s 1970s defensive line?", "Steel Curtain", "Purple People Eaters", "Fearsome Foursome", "Orange Crush"],
+["Which Czech was drafted 5th by Pittsburgh in 1990?", "Jaromír Jágr", "Dominik Hašek", "David Výborný", "Pavel Bure"],
+["Which Pirate ended his career with exactly 3,000 hits?", "Roberto Clemente", "Honus Wagner", "Paul Waner", "Willie Stargell"],
+["What was the Civic Arena’s popular nickname?", "The Igloo", "The Igloo Dome", "The Icebox", "The Pond"],
+["Which Pittsburgh ballpark hosted the 1903 World Series?", "Exposition Park", "Forbes Field", "Three Rivers", "PNC Park"],
+["Which Steeler set a then-franchise rushing record with 1,690 yards in 2006?", "Willie Parker", "Jerome Bettis", "Le’Veon Bell", "Najee Harris"],
+["Who scored the 2008 Final OT goal in Detroit’s Game 5?", "Petr Sýkora", "Evgeni Malkin", "Sidney Crosby", "Ryan Malone"],
+["Which Pirate hit the 10th-inning walk-off HR off Rich Hill in 2017?", "Josh Harrison", "Gregory Polanco", "Starling Marte", "Andrew McCutchen"],
+["Who made the 2021 ACC “fake slide” famous?", "Kenny Pickett", "D’Eriq King", "Sam Hartman", "Phil Jurkovec"],
+["Which Hall of Fame coach grew up in Moon Township?", "John Calipari", "Jim Boeheim", "Mike Krzyzewski", "Rick Pitino"],
+["Who scored five ways in one game for Pittsburgh in 1988?", "Mario Lemieux", "Jaromír Jágr", "Kevin Stevens", "Paul Coffey"],
+["Which pitcher threw 12 perfect innings for Pittsburgh in 1959?", "Harvey Haddix", "Bob Friend", "Steve Blass", "Dock Ellis"],
+["Which Pitt defender won both 1980 Lombardi and Outland awards?", "Hugh Green", "Aaron Donald", "Bill Fralic", "Craig Heyward"],
+["What was Pittsburgh’s merged 1943 NFL team officially called?", "Phil-Pitt Steagles", "Pittsburgh Eagles", "Steel Eagles", "Three Rivers Team"],
+["Which Steeler won 2010 Defensive Player of the Year?", "Troy Polamalu", "James Harrison", "T.J. Watt", "Joey Porter"],
+["Who was rookie goalie for Pittsburgh’s 2016 and 2017 Cups?", "Matt Murray", "Marc-André Fleury", "Tom Barrasso", "Tristan Jarry"],
+["Which Pirate set the 2015 saves record with 51?", "Mark Melancon", "Joel Hanrahan", "Jason Grilli", "Felipe Vazquez"],
+["Which Pitt point guard hit the OT three to beat Duke in 2007?", "Levance Fields", "Carl Krauser", "Ashton Gibbs", "Ronald Ramon"],
+["Which Olympic wrestler became an NFL famous Pittsburgh-area star?", "Kurt Angle", "Kenny Monday", "Bobby Douglas", "Dan Gable"],
+["How did Pittsburgh win the 1970 NFL draft coin toss?", "Called heads", "Called tails", "Won by record", "Beat Chicago"],
+["Who scored Pitt’s 1996 playoff 4OT goal against Washington?", "Petr Nedvěd", "Mario Lemieux", "Ron Francis", "Jaromír Jágr"],
+["Which 1979 Pirates anthem was by Sister Sledge?", "We Are Family", "Another One Bites", "Celebration", "Disco Inferno"],
+["What did Mario Lemieux convert into Penguins ownership?", "Deferred salary", "A loan", "Arena rights", "TV revenue"],
+["Which Pitt defense tackle won four major 2013 awards?", "Aaron Donald", "Calijah Kancey", "Hugh Green", "Gerald Hayes"],
+["Who was the first head coach of the 1967–68 Penguins?", "Red Sullivan", "Scotty Bowman", "Bob Johnson", "Ed Johnston"]
+],
+[
+["Which Pirate hit the 1960 walk-off?", "Bill Mazeroski", "Roberto Clemente", "Dick Groat", "Bob Skinner"],
+["Which Steeler was starting QB in Super Bowl XXX?", "Neil O'Donnell", "Mike Tomczak", "Kordell Stewart", "Ben Roethlisberger"],
+["Who scored the Penguins’ 4OT goal vs. Washington in 1996?", "Petr Nedvěd", "Jaromír Jágr", "Mario Lemieux", "Ron Francis"],
+["Who is the Pitt player who hit OT 3 vs Duke at MSG?", "Levance Fields", "Carl Krauser", "Ashton Gibbs", "Ronald Ramon"],
+["Which Pittsburgh-area Olympic wrestler became WWE champion?", "Kurt Angle", "John Cena", "Brock Lesnar", "Ken Shamrock"],
+["How did Steelers win top 1970 draft position over Bears?", "Coin toss", "Head-to-head", "Strength of schedule", "Lottery"],
+["What was 1979 Pirates anthem?", "We Are Family", "Dancing Queen", "Celebration", "YMCA"],
+["What Penguins debt did Mario Lemieux convert to ownership?", "$32.5 million", "$20 million", "$10 million", "$50 million"],
+["Which Pittsburgh minor-league team plays in Altoona?", "Altoona Curve", "Bradenton Marauders", "Indianapolis Indians", "Greensboro Grasshoppers"],
+["Who scored both goals for Penguins in Game 7 of 2009?", "Maxime Talbot", "Sidney Crosby", "Evgeni Malkin", "Pascal Dupuis"],
+["Which Penguins forward scored 85 goals in 1988–89?", "Mario Lemieux", "Kevin Stevens", "Jaromír Jágr", "Rick Tocchet"],
+["Who started Pittsburgh’s 2017 playoff game vs Kansas City?", "Ben Roethlisberger", "Landry Jones", "Josh Dobbs", "Mike Vick"],
+["Who was Pirates Wild Card starter in 2013?", "Francisco Liriano", "Gerrit Cole", "A.J. Burnett", "Charlie Morton"],
+["Who grew up in Donora and starred in MLB?", "Ken Griffey Jr.", "Stan Musial", "Ken Griffey Sr.", "Joe Montana"],
+["Who coached Pitt before Chuck Noll?", "Bill Austin", "Buddy Parker", "Mike Nixon", "John Michelosen"],
+["Which Pirate won four NL batting titles in the 1960s?", "Roberto Clemente", "Bill Mazeroski", "Willie Stargell", "Dick Groat"],
+["Who coached Pitt’s 1976 national champion?", "Johnny Majors", "Jackie Sherrill", "Mike Gottfried", "Dan Marino"],
+["Who was the Penguins 1996 4OT scorer vs Washington?", "Petr Nedvěd", "Mario Lemieux", "Ron Francis", "Jaromír Jágr"],
+["Who was first Penguins draft pick in 1967?", "Steve Rexe", "Michel Briere", "Ken Schinkel", "Red Sullivan"],
+["Which Pipers star won 1967–68 ABA MVP?", "Connie Hawkins", "Charlie Williams", "Art Heyman", "Doug Moe"],
+["Which Steeler caught Super Bowl XLIII’s winning TD?", "Santonio Holmes", "Hines Ward", "Heath Miller", "Nate Washington"],
+["Which hit on Crosby caused 2011 concussion symptoms?", "David Steckel", "Matt Cooke", "Alex Ovechkin", "Mike Green"],
+["Who started 2015 NL Wild Card for Pittsburgh?", "Gerrit Cole", "A.J. Burnett", "Francisco Liriano", "Jeff Locke"],
+["Which Pitt women won 2024 national volleyball player honors?", "Olivia Babcock", "Kristin Clark", "Nandor Szerb", "Chiamaka Nwokolo"],
+["Which Aliquippa Hall of Famer played CB for Patriots?", "Ty Law", "Darrelle Revis", "Sean Gilbert", "Mike Ditka"],
+["Which QB did Steelers draft 1955 and cut?", "Johnny Unitas", "Len Dawson", "Roger Staubach", "Joe Namath"],
+["Which manager won 1979 for Pittsburgh?", "Chuck Tanner", "Danny Murtaugh", "Jim Leyland", "Clint Hurdle"],
+["Who founded Steelers in 1933?", "Art Rooney Sr.", "Dan Rooney", "Chuck Noll", "Ernie Holmes"]
+],
+[
+["Who blocked Cincinnati’s OT PAT attempt in 2022?", "Minkah Fitzpatrick", "T.J. Watt", "Cam Sutton", "Miles Killebrew"],
+["Name Pittsburgh’s 2016 HBK line.", "Hagelin, Bonino, Kessel", "Crosby, Malkin, Guentzel", "Rust, Bonino, Kessel", "Hagelin, Malkin, Hornqvist"],
+["Which Brave was ruled safe in the 19-inning 2011 game?", "Julio Lugo", "Dan Uggla", "Chipper Jones", "Freddie Freeman"],
+["Who kicked Pitt’s winner at Clemson in 2016?", "Chris Blewitt", "Aaron Mathews", "Darrin Hall", "Joey Slye"],
+["Which 2008 US Open playoff golfer grew up Greensburg?", "Rocco Mediate", "Jim Furyk", "Tiger Woods", "Arnold Palmer"],
+["Which Hall of Famers came in Steelers’ 1974 draft?", "Swann, Lambert, Stallworth, Webster", "Swann, Greene, Blount, Harris", "Lambert, Shell, Harris, Greene", "Stallworth, Webster, Noll, Harris"],
+["Who holds Penguins non-Crosby/Jagr season goals record?", "Kevin Stevens", "Petr Nedvěd", "Rick Tocchet", "Jaromír Jágr"],
+["Who got win after 9th in Game 7 1960?", "Harvey Haddix", "Bill Mazeroski", "Roy Face", "Bob Friend"],
+["Who won Pitt’s only Heisman?", "Tony Dorsett", "Dan Marino", "Larry Fitzgerald", "Hugh Green"],
+["Which corporation bought Pittsburgh Condors and initiated name?", "Haven Industries", "Jack Frost", "Concorde", "Mason Industries"],
+["Which Steeler scored on fumble return in Ben’s final game?", "T.J. Watt", "Cam Heyward", "Minkah Fitzpatrick", "Zach Gentry"],
+["Who scored Cup-clinching goal in 2017 Game 6?", "Patric Hörnqvist", "Sidney Crosby", "Phil Kessel", "Jake Guentzel"]
+]
 ]
 // Shuffled bags are persisted by question number so a restart does not reset the rotation.
-const key='threeRivers.cards.v3'
+const key='threeRivers.cards.v4'
 let bags=[[],[],[]],order=[],recent=[[],[],[]]
 try{let saved=JSON.parse(localStorage.getItem(key))
 if(saved?.length===3&&saved.every((a,k)=>Array.isArray(a)&&a.every(i=>questions[k][i])))bags=saved}catch{}
