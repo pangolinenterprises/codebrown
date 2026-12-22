@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Code Brown Boy: A Three Rivers Emergency</title>
+<style>
+@font-face{font-family:B;src:url(title.woff2)}
+*{box-sizing:border-box;user-select:none;touch-action:none}
+body{margin:0;background:#77cef2;color:#142440;font:bold 16px Arial;overflow:hidden}
+canvas,section{position:fixed;inset:0;width:100%;height:100%}
+section{display:flex;align-items:center;justify-content:center;text-align:center;pointer-events:none}
+[hidden]{display:none!important}
+button,.card{pointer-events:auto;font:inherit;border:3px solid #142440;color:inherit;border-radius:18px;background:#fff9df;box-shadow:0 5px #142440;padding:12px;cursor:pointer}
+button:active{transform:translateY(4px);box-shadow:none}
+#intro{width:54%;flex-direction:column;filter:drop-shadow(0 3px 0 #fff6)}
+h1{font: min(9vw,14vh)/.94 B;margin:0;transform:rotate(-5deg);color:ivory;-webkit-text-stroke:.095em #17233c;paint-order:stroke fill;text-shadow:0 .09em #17233c}
+h1 b{font-weight:400;color:#ffcd28;font-size:1.14em}
+.ribbon{background:#17233c;color:white;font:min(2.12vw,3.3vh) B;transform:rotate(-5deg);padding: .3em .8em;margin:2vh 0 5vh;border-radius:7px}
+.gold{background:#ffd332;font:clamp(16px,3.6vh,28px) B;padding:.45em 1.35em}
+#intro small{margin:14px;background:#142440df;border-radius:20px;padding:6px 13px;color:white}
+#hud{align-items:flex-start;padding:max(12px,env(safe-area-inset-top)) max(15px,env(safe-area-inset-right));justify-content:space-between}
+.pill,#marker,#toast{background:#142440f5;border:2px solid white;border-radius:16px;color:white;padding:8px 12px;font:14px B}
+#bar{background:#46546b;border-radius:10px;margin-top:5px;overflow:hidden;width:clamp(120px,24vw,260px)}
+#fill{height:10px;background:#ffce27}
+#marker,#toast{position:fixed;transform:translate(-50%,-50%);white-space:nowrap;font: bold 14px Arial}
+#marker{background:#ffda35;color:#142440;border-color:#142440}
+#toast{top:78%;left:50%;white-space:normal;width:max-content;max-width:64%}
+#stick{position:absolute;bottom:9%;left:max(6%,env(safe-area-inset-left));width:106px;height:106px;border-radius:100%;background:#14244060;border:3px solid white}
+#knob{margin:24px;background:#fff9df;width:52px;height:52px;border-radius:100%;box-shadow:0 3px #17233c77}
+#look{position:absolute;right:6%;bottom:16%;color:white;text-shadow:1px 2px 3px #17233c}
+#modal{background:#0f214977;pointer-events:auto}
+.card{cursor:auto;width:min(92vw,480px);padding:20px;max-height:96%;overflow:auto;touch-action:pan-y}
+h2{font:clamp(17px,4vh,26px)/1.2 B;margin:4px 0 10px}
+p{line-height:1.3;margin:10px 0}
+#choices{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0 4px}
+#choices button{background:#ffdb52}
+#sound{position:fixed;right:max(12px,env(safe-area-inset-right));bottom:12px;font-size:12px;padding:6px 10px}
+@media(orientation:portrait){#intro{width:100%;justify-content:flex-start;padding-top:7vh}h1{font-size:min(15vw,8vh)}.ribbon{font-size:3.6vw;margin-bottom:auto}#intro small{margin-bottom:6vh}#look{bottom:15%}}
+@media(max-height:390px){.card{padding:10px}p{margin:6px}#choices button{padding:8px}}
+#hud{z-index:2;flex-direction:column;align-items:center;justify-content:flex-start;padding-top:6px}
+#marker,.asking #stick,.asking #toast,.asking #look,.asking #score{display:none}
+#hud .pill:first-child{width:min(88%,570px);padding:5px 10px;box-shadow:0 3px 0 #07193477}
+#need{font-size:clamp(11px,3vw,16px)}
+#score{font:800 13px Arial;padding:4px 12px;margin-top:4px}
+#bar{width:100%;height:16px;margin:3px 0 0}
+#fill{height:100%;background:repeating-linear-gradient(-55deg,#ffc425 0 11px,#ff8e25 11px 22px);animation:flow .7s infinite linear}
+.danger #fill{background:repeating-linear-gradient(-55deg,#ff3333 0 11px,#ff7525 11px 22px)}
+.danger .pill:first-child{animation:pulse .42s infinite alternate}
+@keyframes flow{to{background-position:27px 0}}
+@keyframes pulse{to{transform:scale(1.035);background:#ab1730;box-shadow:0 0 18px #ff2411}}
+#modal{padding-top:62px}
+.card{max-height:99%;padding:14px;touch-action:pan-y}
+.card *{touch-action:pan-y}
+#sound{z-index:3}
+#toast{font-size:13px;top:82%;max-width:49%}
+@media(max-height:430px){.card{padding:9px;width:min(78vw,540px)}#choices{margin-top:6px;gap:7px}.card h2{font-size:17px}.card p{font-size:14px;margin:5px}#choices button{padding:7px}}
+@media(orientation:portrait){#toast{top:68%;max-width:90%}}
+#thought{position:fixed;left:50%;top:5%;transform:translateX(-50%);background:#fffbea;color:#192643;border:4px solid #192643;border-radius:50%;text-align:center;font:clamp(18px,5.7vh,6vw)/1.05 B;padding:.65em 1em;white-space:nowrap;box-shadow:0 4px #192643;animation:pop .34s ease-out both}
+#thought:after,#thought:before{content:'';position:absolute;border:3px solid #192643;background:#fffbea;border-radius:50%;width:.62em;height:.62em;left:63%;top:101%}
+#thought:after{left:58%;top:128%;width:.3em;height:.3em}
+#thought span{display:block;color:#ce3c27;animation:pop .35s .85s both}
+@keyframes pop{0%{scale:0}70%{scale:1.12}100%{scale:1}}
+@media(orientation:portrait){#thought{top:16%;font-size:7vw}}
+@media(orientation:landscape){
+#hud:not(.asking){flex-direction:row;align-items:flex-start;justify-content:space-between}
+#hud:not(.asking) .pill:first-child{width:36%;min-width:202px;max-width:345px}
+#hud:not(.asking) #need{font-size:clamp(10px,1.45vw,15px)}
+#toast{top:90%;padding:5px 10px}
+#score{margin-top:0;padding:7px 11px}
+}
+@media(orientation:portrait){#toast{top:72%;font-size:12px}}
+</style>
+<canvas id="world"></canvas>
+<section id="intro"><h1>Code<br><b>Brown</b><br>Boy</h1><div class="ribbon">A Three Rivers Emergency</div><button class="gold" id="start">▶ Start game</button><small>Pittsburgh, PA &nbsp; ★ &nbsp; 4 runs · 5 fans each</small></section>
+<div hidden id="thought">Code Brown!<span>Code Brown!</span></div><section hidden id="hud"><div class="pill"><span id="need"></span><div id="bar"><div id="fill"></div></div></div><div class="pill" id="score"></div><div id="marker"></div><div id="stick"><div id="knob"></div></div><div id="look">Run ↑</div><div id="toast" hidden></div></section>
+<section hidden id="modal"><div class="card" id="card"></div></section>
+<button id="sound">Sound on</button>
+<script src="three.min.js"></script><script src="quiz.js"></script><script src="city.js"></script><script src="cast.js"></script><script src="play.js"></script></html>
+
